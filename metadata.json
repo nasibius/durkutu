@@ -1,0 +1,6 @@
+{
+  "name": "DurKutu",
+  "description": "Bağımlılıklarla mücadelede oyun içi harcamalara yönelik farkındalık uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
