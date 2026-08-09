@@ -104,11 +104,11 @@ export const Overview = () => {
                   {t.solution.steps.map((step, idx) => {
                     const Icon = solutionIcons[idx];
                     return (
-                      <div key={idx} className="bg-[#111111] text-white p-10 rounded-[32px] flex flex-col items-center text-center hover:bg-[#151515] transition-colors">
-                        <div className="text-[#0071e3] mb-8 w-14 h-14 flex items-center justify-center bg-[#1d1d1f] rounded-full">
+                      <div key={idx} className="bg-[#f5f5f7] p-10 rounded-[32px] flex flex-col items-center text-center hover:scale-[1.02] transition-transform duration-300">
+                        <div className="text-[#0071e3] mb-8 w-14 h-14 flex items-center justify-center bg-white rounded-full shadow-[0_2px_8px_rgba(0,0,0,0.04)]">
                           <Icon strokeWidth={1.5} className="w-7 h-7" />
                         </div>
-                        <h3 className="text-[21px] font-semibold mb-4 tracking-tight">{step.title}</h3>
+                        <h3 className="text-[21px] font-semibold text-[#1d1d1f] mb-4 tracking-tight">{step.title}</h3>
                         <p className="text-[#86868b] text-[15px] leading-relaxed font-medium">
                           {step.desc}
                         </p>
